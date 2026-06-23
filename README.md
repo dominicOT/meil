@@ -1,4 +1,4 @@
-# Landlord Go Mailing Service (`go-meil`)
+# Go Mailing Service (`go-meil`)
 
 A highly performant, concurrent, and rate-limited email queue and API service built in Go. It utilizes Google Cloud Firestore as its persistent storage, transaction queue, and audit log layer. It is designed for reliable, distributed email processing with automatic retries, concurrency control, and global rate-limiting.
 
@@ -103,7 +103,7 @@ Configuration is managed via environment variables. You can also place a `.env` 
 | :--- | :--- | :--- |
 | `PORT` | The port the HTTP API server binds to. | `8080` |
 | `FIREBASE_CREDENTIALS_PATH` | Path to the Firebase service account JSON file. | `firebase/go-meil-firebase-adminsdk-fbsvc-b54b2ca51e.json` |
-| `FIREBASE_PROJECT_ID` | Your Google Cloud / Firebase Project ID. | `landlord-go-mailing-service` |
+| `FIREBASE_PROJECT_ID` | Your Google Cloud / Firebase Project ID. | `go-mailing-service` |
 | `SMTP_HOST` | Host address of your SMTP server. | `smtp.gmail.com` |
 | `SMTP_PORT` | Port of your SMTP server. | `587` |
 | `SMTP_USERNAME` | SMTP authentication username. If empty, Mock Mailer is used. | *Empty* (triggers Mock Mailer) |
@@ -174,7 +174,7 @@ go run main.go
 ```
 The console output will indicate which SMTP settings are active and confirm successful Firestore connection:
 ```text
-Starting Landlord Mailing Service...
+Starting Mailing Service...
 Firestore client initialized successfully
 [Mailer] SMTP Mailer initialized on host smtp.gmail.com:587
 Starting QueueManager with 5 concurrent workers...
